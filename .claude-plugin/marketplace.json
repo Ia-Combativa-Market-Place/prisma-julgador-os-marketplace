@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "prisma-julgador-os-marketplace",
+  "description": "Marketplace oficial do plugin Prisma do Julgador OS. A peça lida pelo prisma de quem vai julgá-la — órgão identificado, padrão real com estatística honesta, tese adaptada, revisão adversarial em 3 vozes.",
+  "owner": {
+    "name": "Sbroggio Advocacia & IA Combativa"
+  },
+  "plugins": [
+    {
+      "name": "prisma-julgador-os",
+      "source": "./prisma-julgador-os",
+      "description": "A peça lida pelo prisma de quem vai julgá-la. Identifica o órgão julgador (DataJud + regras de distribuição do CPC), monta o perfil estatístico real daquele órgão com n e intervalo de confiança, varre a jurisprudência filtrada por relator com fetch real, cruza a tese na matriz de aderência, reescreve a ênfase da peça sem trocar o mérito e roda revisão adversarial em 3 vozes: magistrado do caso, parte contrária e Suprema Corte R1-R4. Perfil não é previsão — humildade obrigatória, sempre.",
+      "author": {
+        "name": "Sbroggio Advocacia & IA Combativa"
+      }
+    }
+  ]
+}

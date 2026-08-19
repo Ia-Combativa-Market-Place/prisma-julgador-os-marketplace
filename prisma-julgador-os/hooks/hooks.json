@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '[prisma-julgador-os] Prisma do julgador carregado. Use /prisma para ler a peça pelo prisma de quem vai julgá-la — perfil não é previsão, e a identificação é sempre sugerida.'"
+          }
+        ]
+      }
+    ]
+  }
+}

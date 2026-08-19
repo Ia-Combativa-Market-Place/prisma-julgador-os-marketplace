@@ -1,0 +1,8 @@
+{
+  "name": "prisma-julgador-os",
+  "version": "0.1.0",
+  "description": "A peça lida pelo prisma de quem vai julgá-la. Identifica o órgão julgador (DataJud + regras de distribuição do CPC), monta o perfil estatístico real daquele órgão (com n e intervalo de confiança, nunca número solto), varre a jurisprudência filtrada por relator com fetch real na fonte, cruza a tese na matriz de aderência, reescreve a ênfase da peça à linha que o órgão acolhe — sem trocar o mérito — e roda revisão adversarial em 3 vozes: o magistrado do caso, a parte contrária e a Suprema Corte R1-R4. Perfil não é previsão: o produto analisa o padrão público do órgão no exercício da função, com humildade obrigatória — a identificação é sempre sugerida e o advogado confirma.",
+  "author": {
+    "name": "IA Combativa"
+  }
+}
